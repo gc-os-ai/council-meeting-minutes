@@ -1,0 +1,189 @@
+
+# GC.OS Council Meeting Notes 2026-09-29
+**Date:**
+29/09/2026, 15:30pm UTC
+
+**Attendees:** AA, FK, AS
+
+**Minuting:** AA
+
+**Moderator:** FK
+
+## Agenda
+
+1. Review of agenda
+2. Review of minutes
+3. Review of actions
+    * Website for Meeting Notes
+        * FK: Still track issue - Tobias will work on this
+    - action on FK: Post about this issue of flood of new projects applying for affiliation. We need discuss how to handle it.
+        * FK: action for new council - both procedure setup and actual pending applications
+    * action FK: look into profesional services for IT security
+        * track
+    * Action FK: ensure forms suitable for sktime elections. provide MR or double check correctness of links.
+    * Action MR: update sktime elections repo with updated links
+    * governance model consolidate & display on website
+        * action FK: Create the poll
+    * procedure setup and actual pending applications, new project admission
+        * action everyone: Come up with ideas for making decisions on how to select projects for admission.
+        * action J: post it to the council channel on discord.
+    * action everyone: If you have a project idea that can be funded; talk to AA.
+    * action AA: Chase Zerodha re funding
+    * potential dev days at Ulm - when?
+        - action FK: Post this idea on the channel; can decide based on that.
+    * action all: send ideas to Ankur for coordination
+    * Action AA: compile information regarding grants for companies.
+
+4. no further items due to low attendance?
+
+7. AoB
+
+## Notes
+
+1. Review of agenda
+2. Review of minutes
+    - Approved.
+4. Review of actions
+    * Website for Meeting Notes
+        * FK: Still track issue - Tobias will work on this
+        * FK: No change; keep tracking
+    
+    - action on FK: Post about this issue of flood of new projects applying for affiliation. We need discuss how to handle it.
+        * FK: action for new council - both procedure setup and actual pending applications
+        * FK: Voting done; We will adapt the Pytorch process. Will need to appoint a committee.
+        * Keep tracking; discuss this in the next governance model meet.
+
+    * action FK: look into profesional services for IT security
+        * FK: Keep tracking. Exploring and discussing with potential companies.
+
+    * Action FK: ensure forms suitable for sktime elections. provide MR or double check correctness of links.
+        * FK: Not done yet. Will do ASAP.
+
+    * Action FK: update sktime elections repo with updated links
+    * governance model consolidate & display on website
+        * FK: Happening on 13th Oct. We had a poll.
+
+    * procedure setup and actual pending applications, new project admission
+        * action everyone: Come up with ideas for making decisions on how to select projects for admission.
+        * action J: post it to the council channel on discord.
+        * Both done; will happen once we have a committee for project affiliations.
+
+    * action everyone: If you have a project idea that can be funded; talk to AA.
+    * action AA: Chase Zerodha re funding
+        * Action AA: Open acct/org in NL and a non-profit org.
+
+    * potential dev days at Ulm - when?
+        - action FK: Post this idea on the channel; can decide based on that.
+        - FK: Nov 2-3, Planning to put up announcement for it. Also advertise among students.
+    * action all: send ideas to Ankur for coordination
+        * AA: FK has sent some ideas;
+        * Keep tracking.
+    * Action AA: compile information regarding grants for companies.
+        * Keep tracking.
+
+4. AoB
+    * AS. apply for pytorch affliation for pytorch-forecasting?
+        * action AS: Will look into more details of what this entails.
+
+    * FK: developer days Nov 2, 3 (and 4?)
+        * FK: Booked hotels. Some reactions on announcements for joining.
+        * FK needs to check with them if they can actually join (geographically close by).
+        * FK: GC.OS can announce a series of events starting oct 27th (opening day of the series). 2nd event would be: Nov 2-4 (developer days). Should try to market it to students and professionals who are intersted in OSS. Will have presentations/talks on open-tech, how to self-host AI in collab with other people in the space.
+        * FK: Series will continue after the developer days as well.
+        * AS: Who will be presenting?
+        * FK: Could be anything; from both developer and users perspective, for example, package maintainers or how to use open-tech stack. Current scheduled (tentatively) talks are from Chaos computer club + GC.OS maintainers.
+        * FK: Maintainers who are present should try to do an intro to their packages. Attendees can then choose if they want to contribute to any. Also some road map planning.
+
+
+# GC.OS Council Meeting Notes 2026-09-15
+**Date:**
+15/09/2026, 15:30pm UTC
+
+**Attendees:** AA, Jigyasu, FK, AS, UO
+
+**Minuting:** FK
+
+**Moderator:** J
+
+## Agenda
+
+1. Review of agenda
+2. Review of minutes
+3. Review of actions
+    * DS: Ideas around how to best distribute GC.OS funds for ESoC projects.
+        * Still track
+    * Website for Meeting Notes
+        * FK: Still track issue - Tobias will work on this
+    - action on FK: Post about this issue of flood of new projects applying for affiliation. We need discuss how to handle it.
+        * FK: action for new council - both procedure setup and actual pending applications
+    * action FK: look into profesional services for IT security
+        * track
+    * Action FK: ensure forms suitable for sktime elections. provide MR or double check correctness of links.
+    * Action MR: update sktime elections repo with updated links
+    * governance model consolidate & display on website
+        * action FK: Create the poll
+    * procedure setup and actual pending applications, new project admission
+        * action everyone: Come up with ideas for making decisions on how to select projects for admission.
+        * action J: post it to the council channel on discord.
+    * action everyone: If you have a project idea that can be funded; talk to AA.
+* action AA: Chase Zerodha re funding
+* potential dev days at Ulm - when?
+    - action FK: Post this idea on the channel; can decide based on that.
+
+4. reserved item
+5. Grant application ideas.
+7. AoB
+
+
+## Notes
+
+1. Review of agenda
+    * agreed as below
+2. Review of minutes 2026-09-01
+    * no comments, agreed
+3. Review of actions
+    * DS: Ideas around how to best distribute GC.OS funds for ESoC projects.
+        * Still track
+        * moved to governance meeting, close here and discuss there
+    * Website for Meeting Notes
+        * FK: Still track issue - Tobias will work on this
+        * FK: tracked as an issue now https://github.com/gc-os-ai/website/issues/50, we can remove it here
+    - action on FK: Post about this issue of flood of new projects applying for affiliation. We need discuss how to handle it.
+        * FK: action for new council - both procedure setup and actual pending applications
+        * moved to governance meeting, close here and discuss there
+    * action FK: look into professional services for IT security
+        * track
+        * FK has made some calls for local providers in the Ulm region (found five), still waiting for description of services and price lists. Ongoing, track
+    * Action FK: ensure forms suitable for sktime elections. provide MR or double check correctness of links.
+    * Action MR: update sktime elections repo with updated links
+        * FK will take this from MR, send this out this week.
+    * governance model consolidate & display on website
+        * action FK: Create the poll
+        * FK update: poll ends in 2 hours
+    * procedure setup and actual pending applications, new project admission
+        * action everyone: Come up with ideas for making decisions on how to select projects for admission.
+        * action J: post it to the council channel on discord.
+            * done, discuss this in governance meeting
+    * action everyone: If you have a project idea that can be funded; talk to AA.
+        * FK: sent some ideas to Ankur
+* action AA: Chase Zerodha re funding
+    * no success yet, track
+* potential dev days at Ulm - when?
+    - action FK: Post this idea on the channel; can decide based on that.
+    - FK forgot, will post
+    - FK suggests Nov 2 and 3, this will work for Shashank (attending GSOC summit in Munich)
+    - FK will get in touch with Ankur for reimbursement
+
+
+3. timing of governance meeting kick-off
+
+* probably Oct 13, based on current state of poll
+
+4. reserved item
+5. Grant application ideas.
+    * discussion
+    * action: all send ideas to Ankur for coordination
+    * Action AA: compile information regarding grants for companies.
+
+7. AoB
+
